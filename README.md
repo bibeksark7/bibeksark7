@@ -3,7 +3,7 @@
   <img src="banner-light.svg" width="100%" alt="Bibek Sarkar. Electrical Engineering at McMaster University. Digital design and verification, embedded systems and software.">
 </picture>
 
-I'm a second-year Electrical Engineering (Co-op) student at McMaster University and a former software developer intern at Bumby Wool. I'm currently looking for **2027 internships** in digital design and verification, embedded systems, and software. You can contact me on [LinkedIn](https://www.linkedin.com/in/bibeksarkar7) or at bibeksark7@gmail.com.
+I'm a second-year Electrical Engineering (Co-op) student at McMaster University and a former software developer intern at [Bumby Wool](https://bumbywool.com). I'm currently looking for **2027 internships** in digital design and verification, embedded systems, and software. You can contact me on [LinkedIn](https://www.linkedin.com/in/bibeksarkar7) or at bibeksark7@gmail.com.
 
 ### Right now
 
