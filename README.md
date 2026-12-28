@@ -3,7 +3,7 @@
   <img src="banner-light.svg" width="100%" alt="Bibek Sarkar. Electrical Engineering at McMaster University. RTL design, verification and embedded systems.">
 </picture>
 
-I'm a second-year Electrical Engineering (Co-op) student at McMaster, looking for **2027 internships** in design verification, RTL/FPGA design and embedded systems.
+I'm a second-year Electrical Engineering (Co-op) student at McMaster, looking for **2027 internships** in design verification, RTL/FPGA design and embedded systems. Reach me on [LinkedIn](https://www.linkedin.com/in/bibeksarkar7) or at bibeksark7@gmail.com.
 
 ### Right now
 
