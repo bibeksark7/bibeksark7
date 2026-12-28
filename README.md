@@ -14,7 +14,7 @@ I'm a second-year Electrical Engineering (Co-op) student at McMaster, looking fo
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="tools-dark.svg">
-  <img src="tools-light.svg" width="100%" alt="Tech Stack: SystemVerilog, UVM, SVA, cocotb, Python, C++, C, Java, TypeScript, SQL, RISC-V, AXI4-Lite. Tools: Verilator, Icarus Verilog, Spike, SymbiYosys, Quartus Prime, EasyEDA, PSpice, WaveForms, MATLAB, Git, GitHub Actions, Linux.">
+  <img src="tools-light.svg" width="100%" alt="Tech Stack: SystemVerilog, C/C++, Python, cocotb, RISC-V, Java, TypeScript, SQL. Tools: Verilator, Icarus Verilog, SymbiYosys, Quartus Prime, EasyEDA, PSpice, WaveForms, Linux.">
 </picture>
 
 ### Contact
